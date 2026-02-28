@@ -1,0 +1,21 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[Suppliers] (Table)
+       Default Constraint: unnamed constraint on [dbo].[Suppliers] (Default Constraint)
+       [dbo].[AddSuppliers] (Procedure)
+       [dbo].[DeleteSuppliers] (Procedure)
+       [dbo].[GetAllSuppliers] (Procedure)
+       [dbo].[SearchSuppliers] (Procedure)
+       [dbo].[UpdateSuppliers] (Procedure)
+
+** Supporting actions
